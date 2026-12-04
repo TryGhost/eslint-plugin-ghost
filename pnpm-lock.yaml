@@ -182,7 +182,7 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  minimatch@10: 11.0.5
+  minimatch@10: 11.0.10
 
 importers:
 
