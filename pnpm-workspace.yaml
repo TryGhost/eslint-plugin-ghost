@@ -6,7 +6,10 @@ blockExoticSubdeps: true
 # flat node_modules layout used by Yarn Classic.
 nodeLinker: hoisted
 
-# typescript-estree only calls minimatch(), which the patched major still supports.
-# Remove once @typescript-eslint requires minimatch 11.
 overrides:
-  'minimatch@10': 11.0.5
+  # typescript-estree only calls minimatch(). The selector is a range so it also
+  # lifts 11.x releases below the patched 11.0.10.
+  'minimatch@>=10 <11.0.10': 11.0.10
+  # ESLint 8's flat-cache 3 calls rimraf.sync with glob disabled, which rimraf 6
+  # still supports; this drops glob 7. Remove once ESLint is upgraded.
+  'rimraf@3': 6.1.4
