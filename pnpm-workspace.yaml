@@ -9,7 +9,7 @@ nodeLinker: hoisted
 overrides:
   # typescript-estree only calls minimatch(). The selector is a range so it also
   # lifts 11.x releases below the patched 11.0.10.
-  'minimatch@>=10 <11.0.10': 11.0.10
+  'minimatch@>=10 <11.0.10': 11.0.12
   # ESLint 8's flat-cache 3 calls rimraf.sync with glob disabled, which rimraf 6
   # still supports; this drops glob 7. Remove once ESLint is upgraded.
   'rimraf@3': 6.1.4
