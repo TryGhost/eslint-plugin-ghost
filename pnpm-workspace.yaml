@@ -12,4 +12,4 @@ overrides:
   'minimatch@>=10 <11.0.10': 11.0.10
   # ESLint 8's flat-cache 3 calls rimraf.sync with glob disabled, which rimraf 6
   # still supports; this drops glob 7. Remove once ESLint is upgraded.
-  'rimraf@3': 6.1.4
+  'rimraf@3': 6.1.6
